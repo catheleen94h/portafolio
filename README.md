@@ -44,18 +44,5 @@ portafolio/
 └── index.html       # Página de inicio
 ```
 
-## Ejecución local
 
-1. Clona el repositorio:
-
-   ```bash
-   git clone https://github.com/catheleen94h/portafolio.git
-   cd portafolio
-   ```
-
-2. Abre la carpeta en VS Code.
-
-3. Haz clic derecho sobre `index.html` y selecciona **Open with Live Server**.
-
-> Usa un servidor local. Si abres `index.html` con doble clic, el navegador normalmente bloquea la carga de la barra de navegación con `fetch`.
 
